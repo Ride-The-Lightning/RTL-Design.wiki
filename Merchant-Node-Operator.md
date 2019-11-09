@@ -7,4 +7,10 @@
 
 ***
 
+#### 1. Monitor channel capacity
+* Clear view of the capacity available to receive and send funds
+* Top channels with Inbound capacity
+* Top channels with Outbound capacity
 
+#### 2. Request inbound liquidity
+* Loop-out control on channels
