@@ -1,4 +1,4 @@
-## Priorties
+## Priorities
 
 1. Ensure high availability
 2. Maximize routing fee collection
