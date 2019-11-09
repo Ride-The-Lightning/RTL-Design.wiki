@@ -1,8 +1,8 @@
 ## Priorities
 
 1. Monitor channel capacity
-2. Request inbound liquidity
-3. Quick access to invoice and payment utility
+2. Quick access to invoice and payment utility
+3. Request inbound liquidity
 4. Ability to withdraw money off the lightning node
 
 ***
@@ -13,12 +13,12 @@
 * Top channels with Outbound capacity
 * Max transaction capacity available
 
-#### 2. Request inbound liquidity
-* Loop-out control on channels
-
-#### 3. Quick access to invoice and payment utility
+#### 2. Quick access to invoice and payment utility
 * Quick invoice generation from Dashboard
 * Quick payment from Dashboard
+
+#### 3. Request inbound liquidity
+* Loop-out control on channels
 
 #### 4. Ability to withdraw money off the lightning node
 * Set thresholds on inbound capacity
