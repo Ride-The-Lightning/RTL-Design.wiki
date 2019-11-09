@@ -8,6 +8,8 @@
 6. Multi-node control
 7. High availability
 
+***
+
 #### 1. Ensure high availability
 * Minimize node downtime
 * May require monitoring of critical technical parameters (may not be in scope for RTL)
